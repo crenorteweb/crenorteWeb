@@ -62,7 +62,8 @@ export interface PreCadastro {
 
   nomeCompleto: string;
   cpf: string;
-  endereco: string;
+  cep?: string | null;                     // somente dígitos
+  endereco: string;                        // rua (e número)
   telefone: string;
   email: string;
   bairro: string;

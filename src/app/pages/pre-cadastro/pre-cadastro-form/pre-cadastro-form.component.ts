@@ -133,6 +133,7 @@ export class PreCadastroFormComponent implements OnInit, OnDestroy {
   } = {
       nomeCompleto: '',
       cpf: '',
+      cep: '',
       endereco: '',
       telefone: '',
       email: '',
@@ -511,6 +512,7 @@ export class PreCadastroFormComponent implements OnInit, OnDestroy {
         this.model = {
           nomeCompleto: data.nomeCompleto ?? '',
           cpf: data.cpf ?? '',
+          cep: data.cep ?? '',
           endereco: data.endereco ?? data.enderecoCompleto ?? '',
           telefone: data.telefone ?? data.contato ?? '',
           email: data.email ?? '',
@@ -821,6 +823,7 @@ export class PreCadastroFormComponent implements OnInit, OnDestroy {
     const payloadBase = {
       nomeCompleto: this.limpar(this.model.nomeCompleto),
       cpf: this.cpfSoDigitos(this.model.cpf),
+      cep: String(this.model.cep ?? '').replace(/\D/g, ''),
       endereco: this.limpar(this.model.endereco),
       telefone: this.limpar(this.model.telefone),
       email: this.limpar(this.model.email),
