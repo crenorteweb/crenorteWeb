@@ -31,7 +31,6 @@
     "leaflet": "^1.9.4",
     "leaflet.heat": "^0.2.0",
     "ngx-mask": "^20.0.3",
-    "osmtogeojson": "^3.0.0-beta.5",
     "papaparse": "^5.5.3",
     "tslib": "^2.6.2",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
