@@ -62,11 +62,20 @@
               autocomplete="email" />
           </div> -->
 
-          <!-- <div class="col-12 col-md-6">
-            <label class="form-label">Endereço</label>
+          <div class="col-12 col-md-4">
+            <label class="form-label">CEP</label>
+            <input class="form-control" name="cep" [(ngModel)]="model.cep" mask="00000-000" placeholder="00000-000"
+              inputmode="numeric" autocomplete="postal-code" #cepCtrl="ngModel" />
+            <div *ngIf="cepCtrl.invalid && cepCtrl.touched" class="invalid-feedback d-block mt-1">
+              Informe os 8 dígitos do CEP.
+            </div>
+          </div>
+
+          <div class="col-12 col-md-8">
+            <label class="form-label">Rua</label>
             <input class="form-control" name="endereco" [(ngModel)]="model.endereco"
-              autocomplete="street-address" />
-          </div> -->
+              placeholder="Ex.: Av. Augusto Montenegro, 100" autocomplete="street-address" />
+          </div>
 
           <div class="col-12 col-md-6">
             <label class="form-label">Bairro</label>
